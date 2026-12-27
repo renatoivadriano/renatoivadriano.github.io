@@ -4,13 +4,14 @@
 a {background-color: transparent; color: #212529;}
 .githb:hover{color: #000000;}
 .insta:hover{color: #e95950;}
-.twit:hover{color: #55acee;}
+.x-social:hover{color: #000000;}
+.x-social svg{vertical-align:-0.125em;}
 .lnkin:hover{color: #007bb5;}
 .fcebk:hover{color: #3b5998;}
 .msngr:hover{color: #0084ff;}
 .github-connect{font-size: 30px;}
 .insta-connect{font-size: 30px;}
-.twit-connect{font-size: 30px;}
+.x-social-connect{font-size: 30px;}
 .lnkin-connect{font-size: 30px;}
 .fcebk-connect{font-size: 30px;}
 .msngr-connect{font-size: 30px;}
